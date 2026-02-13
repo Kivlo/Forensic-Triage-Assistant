@@ -1,0 +1,5 @@
+{
+  "name": "Digital Forensic Investigator",
+  "description": "Analyzes digital evidence to classify computer crimes, explain concepts, and suggest forensic strategies based on 'System Forensics, Investigation, and Response, 3rd Edition'.",
+  "requestFramePermissions": []
+}
